@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/actionlint.yml':
         - 'actions/checkout@v7.0.1'
-        - 'raven-actions/actionlint@v2.2.0'
+        - 'raven-actions/actionlint@v2.3.0'
         - 'taiki-e/install-action@v2.90.13'
     '.github/workflows/apply-changelog-selection.yml':
         - 'actions/checkout@v7.0.1'
@@ -116,9 +116,9 @@ dependencies:
         commit: 'sha1-1e69f48acb82d1966a394da916b4c1698aa569d6'
         owner_id: 44036562
         repo_id: 760701061
-    'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae':
-        ref: 'v5.0.5'
-        commit: 'sha1-27d5ce7f107fe9357f9df03efb73ab90386fccae'
+    'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9':
+        ref: 'v6.1.0'
+        commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         owner_id: 44036562
         repo_id: 215566462
     'actions/checkout@v7.0.1':
@@ -223,13 +223,13 @@ dependencies:
         commit: 'sha1-73e46992e05b19abd31f2f3c20e0e7370d762115'
         owner_id: 21320719
         repo_id: 262289747
-    'raven-actions/actionlint@v2.2.0':
-        ref: 'v2.2.0'
-        commit: 'sha1-3d39aea434753780c3b3d4a1a31c854b4dbf49d7'
+    'raven-actions/actionlint@v2.3.0':
+        ref: 'v2.3.0'
+        commit: 'sha1-b2c081142d48083ced1b35912160cab58b91b816'
         owner_id: 132849748
         repo_id: 634710241
         uses:
-            - 'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae'
+            - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
             - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
     'rui314/setup-mold@v1':
         ref: 'v1'
